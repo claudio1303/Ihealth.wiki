@@ -1,0 +1,8 @@
+ Welcome to the Ihealth wiki!
+
+Nosso projeto se concentra no desenvolvimento de um aplicativo que conecta profissionais da área da saúde com pacientes que necessitam de atendimento em domicílio em plena época de pandemia e inovações tecnológicas.
+
+Integrantes:
+
+Claudio Marcio de Oliveira Filho
+Marlon Luiz de Oliveira Gonçalves
