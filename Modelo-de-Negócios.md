@@ -1,7 +1,6 @@
 ----
 ### Modelo de Negocios - Processos
-
-![Processos](https://user-images.githubusercontent.com/61274493/133535851-4fddd0bb-9623-45b7-bfb9-47a13fdb4ec4.PNG)
+![Processos](https://user-images.githubusercontent.com/61274493/133536787-fd26a422-b5b4-442a-bddd-6f0d5e92c732.PNG)
 
 ----
 
